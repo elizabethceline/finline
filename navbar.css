@@ -19,7 +19,6 @@
 .line {
     fill: none;
     transition: stroke-dasharray 400ms, stroke-dashoffset 400ms;
-    stroke: #fff;
     stroke-width: 7.5;
     stroke-linecap: round;
 }
@@ -56,13 +55,7 @@
 .nav-ul li a:hover,
 .space-text:hover {
     letter-spacing: 2px;
-    text-shadow: 0 0 5px var(--glow), 0 0 10px var(--glow);
-}
-
-.nav-logo {
-    filter: drop-shadow(0 0 22px var(--glow));
-    -ms-filter: drop-shadow(0 0 22px var(--glow));
-    -webkit-filter: drop-shadow(0 0 22px var(--glow));
+    text-shadow: 0 0 5px var(--secondary-blue), 0 0 10px var(--secondary-blue);
 }
 
 .nav-unblur {
