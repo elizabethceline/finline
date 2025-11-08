@@ -1,0 +1,101 @@
+.ham {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 400ms;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.hamRotate.active {
+    transform: rotate(45deg);
+}
+
+.hamRotate180.active {
+    transform: rotate(180deg);
+}
+
+.line {
+    fill: none;
+    transition: stroke-dasharray 400ms, stroke-dashoffset 400ms;
+    stroke: #fff;
+    stroke-width: 7.5;
+    stroke-linecap: round;
+}
+
+.ham6 .top {
+    stroke-dasharray: 40 172;
+}
+
+.ham6 .middle {
+    stroke-dasharray: 40 111;
+}
+
+.ham6 .bottom {
+    stroke-dasharray: 40 172;
+}
+
+.ham6.active .top {
+    stroke-dashoffset: -132px;
+}
+
+.ham6.active .middle {
+    stroke-dashoffset: -71px;
+}
+
+.ham6.active .bottom {
+    stroke-dashoffset: -132px;
+}
+
+.nav-ul li a,
+.space-text {
+    transition: .3s ease;
+}
+
+.nav-ul li a:hover,
+.space-text:hover {
+    letter-spacing: 2px;
+    text-shadow: 0 0 5px var(--glow), 0 0 10px var(--glow);
+}
+
+.nav-logo {
+    filter: drop-shadow(0 0 22px var(--glow));
+    -ms-filter: drop-shadow(0 0 22px var(--glow));
+    -webkit-filter: drop-shadow(0 0 22px var(--glow));
+}
+
+.nav-unblur {
+    background-color: rgba(255, 255, 255, 0.55);
+    border-bottom: 1px solid rgba(52, 168, 211, 0.3);
+    box-shadow: 0 4px 12px rgba(52, 168, 211, 0.25);
+    backdrop-filter: blur(10px) brightness(1.05);
+    -webkit-backdrop-filter: blur(10px) brightness(1.05);
+    transition: all 0.3s ease;
+}
+
+.nav-blur {
+    background-color: rgba(240, 250, 255, 0.6);
+    backdrop-filter: blur(16px) brightness(1);
+    -webkit-backdrop-filter: blur(16px) brightness(1);
+    box-shadow: 0 2px 16px rgba(52, 168, 211, 0.35);
+    border-bottom: 1px solid rgba(52, 168, 211, 0.5);
+    transition: all 0.3s ease;
+}
+
+@media screen and (max-width:1419px) {
+    .nav-unblur {
+        background-color: rgba(255, 255, 255, 0.45);
+        backdrop-filter: blur(12px) brightness(0.95);
+        -webkit-backdrop-filter: blur(12px) brightness(0.95);
+        box-shadow: none;
+        border-bottom: none;
+    }
+
+    .nav-blur {
+        background-color: rgba(245, 252, 255, 0.75);
+        backdrop-filter: blur(14px) brightness(1);
+        -webkit-backdrop-filter: blur(14px) brightness(1);
+        box-shadow: 0 0 12px rgba(52, 168, 211, 0.25);
+    }
+}
