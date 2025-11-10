@@ -14,6 +14,8 @@
     <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tw-elements/dist/css/tw-elements.min.css" />
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
     <style>
         * {
             margin: 0;
@@ -97,7 +99,8 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                     <li class="my-4 min-[1024px]:my-0 flex justify-center items-center mx-9
              max-[1024px]:justify-center" data-twe-nav-item-ref>
                         <a class="text-slate-800 min-[1024px]:px-2 font-semibold max-[1024px]:text-lg"
-                            aria-current="page" href="#intro" data-twe-nav-link-ref onclick="closeNav()">Introduction</a>
+                            aria-current="page" href="#intro" data-twe-nav-link-ref
+                            onclick="closeNav()">Introduction</a>
                     </li>
 
                     <li class="my-4 min-[1024px]:my-0 flex justify-center items-center mx-9
@@ -113,14 +116,18 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                     <li class="my-4 min-[1024px]:hidden flex justify-center items-center mx-9
              max-[1024px]:justify-center" data-twe-nav-item-ref>
                         <a class="space-text text-slate-800 min-[1024px]:px-2 font-semibold max-[1024px]:text-lg"
-                            aria-current="page" href="#" data-twe-nav-link-ref onclick="closeNav()">Contact Us</a>
+                            aria-current="page"
+                            href="https://mail.google.com/mail/?view=cm&fs=1&to=finlineapp@gmail.com&su=Question%20about%20Finline%20App&body=Hello%20Finline%20Team%2C%0A%0AI%20have%20a%20question%20regarding%20the%20app.%20Could%20you%20please%20assist%20me%20with%20the%20following%3F%0A%0A(Write%20your%20question%20here)%0A%0AThank%20you%2C%0A%5BYour%20Name%5D"
+                            target="_blank" data-twe-nav-link-ref onclick="
+                            closeNav()">Contact Us</a>
                     </li>
                 </ul>
             </div>
 
             <div class="max-[1024px]:hidden min-[1024px]:flex items-center mr-5">
-                <a class="text-slate-800 min-[1024px]:px-2 font-semibold space-text" aria-current="page" href="#"
-                    data-twe-nav-link-ref onclick="closeNav()">Contact Us</a>
+                <a class="text-slate-800 min-[1024px]:px-2 font-semibold space-text" aria-current="page"
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=finlineapp@gmail.com&su=Question%20about%20Finline%20App&body=Hello%20Finline%20Team%2C%0A%0AI%20have%20a%20question%20regarding%20the%20app.%20Could%20you%20please%20assist%20me%20with%20the%20following%3F%0A%0A(Write%20your%20question%20here)%0A%0AThank%20you%2C%0A%5BYour%20Name%5D"
+                    target="_blank" data-twe-nav-link-ref onclick="closeNav()">Contact Us</a>
             </div>
         </div>
     </nav>
@@ -139,7 +146,8 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                 <h2 class="text-2xl sm:text-3xl md:text-3xl lg:text-4xl text-gray-700 mb-6 sm:mb-8">Plan, Focus, Finish
                 </h2>
                 <button
-                    class="mx-auto md:mx-0 px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold bg-[var(--primary-blue)] text-white rounded-full hover:bg-[var(--button-hover-blue)] border-4 border-white/50 shadow-lg hover:shadow-xl hover:scale-105 w-40" onclick="window.location.href='#intro'">
+                    class="mx-auto md:mx-0 px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold bg-[var(--primary-blue)] text-white rounded-full hover:bg-[var(--button-hover-blue)] border-4 border-white/50 shadow-lg hover:shadow-xl hover:scale-105 w-40"
+                    onclick="window.location.href='#intro'">
                     Explore
                 </button>
             </div>
@@ -397,7 +405,7 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                                     type="button" data-twe-collapse-init data-twe-target="#collapseGeneralOne"
                                     aria-expanded="false" aria-controls="collapseGeneralOne"
                                     data-twe-collapse-collapsed>
-                                    <span class="pr-4">Question 1</span>
+                                    <span class="pr-4">What is Finline?</span>
                                     <span
                                         class="ml-auto h-6 w-6 shrink-0 rotate-[-180deg] fill-current transition-transform duration-200 ease-in-out group-data-[twe-collapse-collapsed]:rotate-0 motion-reduce:transition-none">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
@@ -410,11 +418,11 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                             <div id="collapseGeneralOne" class="!visible hidden" data-twe-collapse-item
                                 aria-labelledby="headingGeneralOne" data-twe-parent="#accordionGeneral">
                                 <div class="px-6 py-5 text-sm sm:text-base text-gray-700 leading-relaxed">
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit nobis totam dolore
-                                    necessitatibus, eaque eum ipsa ut quod fugiat perspiciatis molestias eveniet aut
-                                    neque, amet ex? Odio dolor assumenda, amet earum rem aliquam quasi magni. Error qui
-                                    unde consequuntur cupiditate recusandae quos repudiandae est! Officia aliquam
-                                    tenetur esse vero neque!
+                                    Finline is an iOS applicaton that helps individuals with ADHD (and anyone who
+                                    struggles with
+                                    focus or time management) stay organized, manage their time better, and complete
+                                    tasks more efficiently. It combines smart planning, focus tools, and positive
+                                    reinforcement to create a supportive productivity environment.
                                 </div>
                             </div>
                         </div>
@@ -428,7 +436,7 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                                     type="button" data-twe-collapse-init data-twe-collapse-collapsed
                                     data-twe-target="#collapseGeneralTwo" aria-expanded="false"
                                     aria-controls="collapseGeneralTwo">
-                                    <span class="pr-4">Question 2</span>
+                                    <span class="pr-4">How does the AI Breakdown Tool work?</span>
                                     <span
                                         class="ml-auto h-6 w-6 shrink-0 rotate-[-180deg] fill-current transition-transform duration-200 ease-in-out group-data-[twe-collapse-collapsed]:rotate-0 motion-reduce:transition-none">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
@@ -441,9 +449,14 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                             <div id="collapseGeneralTwo" class="!visible hidden" data-twe-collapse-item
                                 aria-labelledby="headingGeneralTwo" data-twe-parent="#accordionGeneral">
                                 <div class="px-6 py-5 text-sm sm:text-base text-gray-700 leading-relaxed">
-                                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odio, officiis. Error,
-                                    repellendus obcaecati placeat modi aut iste optio laudantium soluta, quas, illum
-                                    facilis atque asperiores maxime officiis quasi non fuga.
+                                    When you add a new task, the AI automatically analyzes it and suggests smaller, more
+                                    manageable subtasks.
+                                    <br> For example, if you enter “Prepare for math exam,” the AI might break it down
+                                    into:
+                                    <br>1. Review Chapter 1 notes
+                                    <br>2. Solve past exam questions
+                                    <br>3. Create a summary sheet
+                                    <br>You can edit or rearrange these subtasks anytime.
                                 </div>
                             </div>
                         </div>
@@ -457,7 +470,7 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                                     type="button" data-twe-collapse-init data-twe-collapse-collapsed
                                     data-twe-target="#collapseGeneralThree" aria-expanded="false"
                                     aria-controls="collapseGeneralThree">
-                                    <span class="pr-4">Question 3</span>
+                                    <span class="pr-4">What does Focus Mode do?</span>
                                     <span
                                         class="ml-auto h-6 w-6 shrink-0 rotate-[-180deg] fill-current transition-transform duration-200 ease-in-out group-data-[twe-collapse-collapsed]:rotate-0 motion-reduce:transition-none">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
@@ -470,10 +483,11 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                             <div id="collapseGeneralThree" class="!visible hidden" data-twe-collapse-item
                                 aria-labelledby="headingGeneralThree" data-twe-parent="#accordionGeneral">
                                 <div class="px-6 py-5 text-sm sm:text-base text-gray-700 leading-relaxed">
-                                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga minima exercitationem
-                                    cum magni eius dolor velit obcaecati nisi repellendus excepturi iure quis
-                                    asperiores, sequi at sint tempora molestias itaque. Labore quas quibusdam error
-                                    tempora explicabo, minus cumque sint blanditiis eveniet.
+                                    Focus Mode helps you minimize distractions and stay concentrated.
+                                    <br>You can:
+                                    <br>1. Mute all notifications
+                                    <br>2. Temporarily lock selected apps
+                                    <br>You’ll also earn reward points the longer you stay in Focus Mode!
                                 </div>
                             </div>
                         </div>
@@ -493,7 +507,7 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                                     type="button" data-twe-collapse-init data-twe-collapse-collapsed
                                     data-twe-target="#collapsePrivacyOne" aria-expanded="false"
                                     aria-controls="collapsePrivacyOne">
-                                    <span class="pr-4">Privacy Question 1</span>
+                                    <span class="pr-4">What are the general terms of using the app?</span>
                                     <span
                                         class="ml-auto h-6 w-6 shrink-0 rotate-[-180deg] fill-current transition-transform duration-200 ease-in-out group-data-[twe-collapse-collapsed]:rotate-0 motion-reduce:transition-none">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
@@ -506,8 +520,9 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                             <div id="collapsePrivacyOne" class="!visible hidden" data-twe-collapse-item
                                 aria-labelledby="headingPrivacyOne" data-twe-parent="#accordionPrivacy">
                                 <div class="px-6 py-5 text-sm sm:text-base text-gray-700 leading-relaxed">
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut architecto aspernatur
-                                    perspiciatis, nobis magnam cumque alias hic animi dolore non.
+                                    By using this app, you agree to these Terms and Conditions. The app is designed to
+                                    help users improve focus and productivity through task management and focus tools.
+                                    You are responsible for how you use the app and your device.
                                 </div>
                             </div>
                         </div>
@@ -521,7 +536,7 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                                     type="button" data-twe-collapse-init data-twe-collapse-collapsed
                                     data-twe-target="#collapsePrivacyTwo" aria-expanded="false"
                                     aria-controls="collapsePrivacyTwo">
-                                    <span class="pr-4">Privacy Question 2</span>
+                                    <span class="pr-4">How does the app handle my data and privacy?</span>
                                     <span
                                         class="ml-auto h-6 w-6 shrink-0 rotate-[-180deg] fill-current transition-transform duration-200 ease-in-out group-data-[twe-collapse-collapsed]:rotate-0 motion-reduce:transition-none">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
@@ -534,9 +549,16 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                             <div id="collapsePrivacyTwo" class="!visible hidden" data-twe-collapse-item
                                 aria-labelledby="headingPrivacyTwo" data-twe-parent="#accordionPrivacy">
                                 <div class="px-6 py-5 text-sm sm:text-base text-gray-700 leading-relaxed">
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur fuga at quia
-                                    ut impedit! Adipisci perferendis, omnis voluptates suscipit cupiditate distinctio
-                                    commodi iste. Eligendi illum minus, voluptas sequi natus non!
+                                    We respect your privacy. All data generated through the app such as app usage
+                                    time,
+                                    focus duration, and activity logs is stored only on your device. We do not
+                                    collect,
+                                    access, or store any of your personal or activity data on our servers. Your data
+                                    stays completely private and under your control.
+                                    This app uses Apple’s Screen Time to temporarily lock or limit selected apps when
+                                    Focus Mode is active. These permissions are used for that purpose and never shared
+                                    or transmitted outside your device.
+
                                 </div>
                             </div>
                         </div>
@@ -550,7 +572,7 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                                     type="button" data-twe-collapse-init data-twe-collapse-collapsed
                                     data-twe-target="#collapsePrivacyThree" aria-expanded="false"
                                     aria-controls="collapsePrivacyThree">
-                                    <span class="pr-4">Privacy Question 3</span>
+                                    <span class="pr-4">What are the limitations of liability?</span>
                                     <span
                                         class="ml-auto h-6 w-6 shrink-0 rotate-[-180deg] fill-current transition-transform duration-200 ease-in-out group-data-[twe-collapse-collapsed]:rotate-0 motion-reduce:transition-none">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
@@ -563,10 +585,8 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
                             <div id="collapsePrivacyThree" class="!visible hidden" data-twe-collapse-item
                                 aria-labelledby="headingPrivacyThree" data-twe-parent="#accordionPrivacy">
                                 <div class="px-6 py-5 text-sm sm:text-base text-gray-700 leading-relaxed">
-                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis nam odio possimus
-                                    quisquam ducimus ipsum, iure perspiciatis sit reprehenderit. Odit velit hic voluptas
-                                    quidem cumque totam beatae veniam eum maiores modi, dolore rerum placeat, fugiat
-                                    quod. Modi harum dolore amet?
+                                    The app is provided “as is.” We are not responsible for any data loss, productivity
+                                    issues, or device errors caused by misuse of the app.
                                 </div>
                             </div>
                         </div>
@@ -577,7 +597,7 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-[#2B7A9E] text-white py-12 sm:py-14 md:py-16 px-6 sm:px-12 md:px-16 lg:px-24">
+    <footer class="bg-[#2B7A9E] text-white py-12 sm:py-14 md:py-16 px-6 sm:px-12 md:px-16 lg:px-24" id="footer">
         <div
             class="w-full mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 md:gap-12 items-start md:items-center">
             <!-- Logo & App Name -->
@@ -601,8 +621,18 @@ py-1 max-[1024px]:py-3 min-[1024px]:flex-wrap" data-twe-navbar-ref>
             <!-- Contact Info -->
             <div class="text-center md:text-right space-y-1">
                 <p class="font-medium text-white text-base sm:text-lg">Contact Us</p>
-                <p class="text-sm sm:text-base text-white/90">IG: <a href="https://www.instagram.com/finline.app"
+                <p class="text-sm sm:text-base text-white/90"><i class="fa-brands fa-instagram fa-lg"></i> <a
+                        href="https://www.instagram.com/finline.app" target="_blank"
                         class="text-[#DBF3FC] hover:underline hover:text-white transition-colors">@finline.app</a></p>
+                <p class="text-sm sm:text-base text-white/90">
+                    <i class="fa-solid fa-envelope fa-lg"></i>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=finlineapp@gmail.com&su=Question%20about%20Finline%20App&body=Hello%20Finline%20Team%2C%0A%0AI%20have%20a%20question%20regarding%20the%20app.%20Could%20you%20please%20assist%20me%20with%20the%20following%3F%0A%0A(Write%20your%20question%20here)%0A%0AThank%20you%2C%0A%5BYour%20Name%5D"
+                        target="_blank" class="text-[#DBF3FC] hover:underline hover:text-white transition-colors">
+                        finlineapp@gmail.com
+                    </a>
+                </p>
+
+
             </div>
         </div>
 
